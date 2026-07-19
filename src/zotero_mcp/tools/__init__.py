@@ -8,6 +8,7 @@ from zotero_mcp.tools import (  # noqa: F401
     retrieval,
     search,
     synthesis,
+    view_pdf,
     write,
 )
 

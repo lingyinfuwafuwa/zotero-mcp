@@ -36,6 +36,10 @@ TOOL_BUDGETS = {
     "zotero_delete_note":              ( 90, 205),
     "zotero_create_annotation":        (130, 295),
     "zotero_create_area_annotation":   (175, 390),
+    # tools/view_pdf.py
+    "zotero_find_figures":             (109, 245),
+    "zotero_view_pdf_pages":           (150, 340),
+    "zotero_view_figure":              (142, 320),
     # tools/retrieval.py
     "zotero_get_tags":                 ( 85, 195),
     # tools/write.py

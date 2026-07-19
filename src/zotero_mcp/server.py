@@ -122,6 +122,11 @@ from zotero_mcp.tools.write import (  # noqa: F401
 from zotero_mcp.tools.read_pdf import (  # noqa: F401
     read_pdf_pages,
 )
+from zotero_mcp.tools.view_pdf import (  # noqa: F401
+    find_figures,
+    view_figure,
+    view_pdf_pages,
+)
 from zotero_mcp.tools.connectors import (  # noqa: F401
     chatgpt_connector_search,
     connector_fetch,
